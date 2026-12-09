@@ -1,13 +1,14 @@
 {
     "version": 2,
-    "redirects": [
+    "rewrites": [
+        {
+            "source": "/health",
+            "destination": "/api/index.js"
+        },
         {
             "source": "/",
-            "destination": "https://github.com/imaliang/tmdb-proxy",
-            "permanent": true
-        }
-    ],
-    "rewrites": [
+            "destination": "/api/index.js"
+        },
         {
             "source": "/t/p/:path*",
             "destination": "https://image.tmdb.org/t/p/:path*"

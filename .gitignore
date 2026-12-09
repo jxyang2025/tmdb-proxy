@@ -31,6 +31,7 @@ build/
 .vscode/
 
 ### 自定义 ###
+首页预览.html
 data/
 node_modules/
 docs/.vuepress/dist/
